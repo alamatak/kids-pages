@@ -1,0 +1,9 @@
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #fdf6e3;
+  color: #222;
+  padding: 24px;
+  line-height: 1.8;
+}
+h1 { color: #b58900; }
+ul { font-size: 18px; }
